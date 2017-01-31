@@ -1,0 +1,2 @@
+Welcome to the Hospital-Management-System wiki!
+This System maintain the day to day state of admission/discharge of patients,list of doctors,report generation and etc. It also maintains blood inventory’s database , Types of bloods available in hospital and details of blood donors . System also prints bills , reports , and details of its entities
